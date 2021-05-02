@@ -1,5 +1,6 @@
 ## Setup
 * [Installation](https://github.com/CodingAir/TradeSystem/wiki/Installation)
 * [Permission allocation](https://github.com/CodingAir/TradeSystem/wiki/Permission-allocation)
+* [Placeholders](https://github.com/CodingAir/TradeSystem/wiki/Placeholders)
 ***
 ## Usage
