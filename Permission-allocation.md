@@ -4,8 +4,8 @@
 * Are all permissions **added correctly** (spelling mistakes, context mistakes, group mistakes)?
 
 # Permission hint
-All **permissions are disabled** be _default_ if the plugin has to create a new Config.yml file. This means, that the default permissions used for trading will be nulled and every user can use them.  
-Permissions can be **enabled** in the _Config.yml_.   
+All **permissions are enabled** by _default_ if the plugin has to create a new Config.yml file. This means, that the default permissions used for trading will be activated and every user need them in order to use the plugin.  
+Permissions can be **disabled** in the _Config.yml_.   
 
 # Permissions
 | Permission                 | Description                                      |
