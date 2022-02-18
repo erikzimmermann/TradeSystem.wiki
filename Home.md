@@ -1,6 +1,3 @@
-# Work in progress
-This wiki is still under development.
-
 # Support
 Please go through my pages on the right sidebar **before contacting** me with simple requests.
 ***
