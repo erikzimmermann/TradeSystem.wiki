@@ -11,9 +11,9 @@ Bukkit.getPluginManager().registerEvents(new Listener() {
     public void onInit(TradeIconInitializeEvent e) throws TradeIconException {
         e.registerIcon(
                 plugin,             // your plugin
-                ExpLevelIcon.class, // the icon class
+                ExpPointIcon.class, // the icon class
                 new EditorInfo(
-                        "Exp level icon",  // The name that will be displayed in the layout editor.
+                        "Exp point icon",  // The name that will be displayed in the layout editor.
                         Type.ECONOMY,             // The layout editor tab
                         (editor) -> new ItemBuilder(XMaterial.EXPERIENCE_BOTTLE),  // The item for the layout editor.
                         false  // Whether this item must be added to the layout or not.
@@ -23,10 +23,10 @@ Bukkit.getPluginManager().registerEvents(new Listener() {
         // Note that you link your preview icon to your main icon. This means you have to register your main icon before.
         e.registerIcon(
                 plugin,
-                ShowExpLevelIcon.class,
+                ShowExpPointIcon.class,
                 new TransitionTargetEditorInfo(    // Use a transition instance for your preview icons to trans
-                        "Exp level preview icon",  // Again the name for the layout editor
-                        ExpLevelIcon.class         // The icon that should be linked by this preview icon.
+                        "Exp point preview icon",  // Again the name for the layout editor
+                        ExpPointIcon.class         // The icon that should be linked by this preview icon.
                 )
         );
     }
