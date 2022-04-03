@@ -10,8 +10,8 @@ Permissions can be **disabled** in the _Config.yml_.
 # Permissions
 | Permission                 | Description                                      |
 |----------------------------|--------------------------------------------------|
-| TradeSystem.Notify         | Notify players when there is an update available |
-| TradeSystem.Modify         | Manage the trade system and its layouts          |
-| TradeSystem.Log            | Access created logs                              |
-| TradeSystem.Trade          | Allow accepting and denying trade requests       |
-| TradeSystem.Trade.Initiate | Allow sending trade requests                     |
+| tradesystem.notify         | Notify players when there is an update available |
+| tradesystem.modify         | Manage the trade system and its layouts          |
+| tradesystem.log            | Access created logs                              |
+| tradesystem.trade          | Allow accepting and denying trade requests       |
+| tradesystem.trade.initiate | Allow sending trade requests                     |
