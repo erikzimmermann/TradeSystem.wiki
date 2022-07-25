@@ -11,7 +11,7 @@ You can choose from a template if you just need the default layout with exp trad
 You need more options? Just create your own layout as explained below!
 
 # Steps to create a layout
-![Creating a trade layout](https://i.imgur.com/OURJKuq.gif)
+![Create a layout](https://user-images.githubusercontent.com/23747243/180758787-7d33a30f-e521-4eb8-bf2d-8ff6ac3dc6b6.gif)
 
 1. Choose a few items for your GUI and add them to your inventory for later.
 2. Run `/tradesystem layout create <name>` to start the layout editor. Every unfinished step is visualized by an item with an enchantment on it.
