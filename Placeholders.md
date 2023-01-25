@@ -5,3 +5,4 @@
 * `%tradesystem_countdown%` - The countdown of the current trade in seconds
 * `%tradesystem_countdown_fancy%` - Count info, defined in Config.yml
 * `%tradesystem_status%` - The status of a player which can be toggle individually with `/trade toggle`
+* `%tradesystem_is_trading%` - Displays "true" if the player is trading or "false" otherwise.
